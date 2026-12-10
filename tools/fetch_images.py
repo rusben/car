@@ -45,15 +45,17 @@ IMAGES = {
 def get(url):
     for i in range(6):
         try:
-            time.sleep(1)
+            time.sleep(2)
             return urllib.request.urlopen(urllib.request.Request(url, headers=UA)).read()
         except urllib.error.HTTPError as e:
             if e.code != 429: raise
-            time.sleep(10 * (i + 1))
+            time.sleep(20 * (i + 1))
     raise RuntimeError(url)
 def clean(s):
     s = re.sub(r"<[^>]+>", "", s or ""); return re.sub(r"\s+", " ", html.unescape(s)).strip()
 os.makedirs(os.path.join(ROOT, "img"), exist_ok=True)
+cp = os.path.join(ROOT, "data/credits.json")
+old = json.load(open(cp)) if os.path.exists(cp) else {}
 credits = {}
 for key, name in IMAGES.items():
     q = urllib.parse.urlencode(dict(action="query", titles="File:" + name, prop="imageinfo",
@@ -61,14 +63,18 @@ for key, name in IMAGES.items():
     pg = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"][0]
     ii = pg["imageinfo"][0]; m = ii["extmetadata"]
     gif = ii["mime"] == "image/gif"
-    src = ii["url"] if gif else ii.get("thumburl", ii["url"])
+    src = (ii["url"] if gif else ii.get("thumburl", ii["url"])).split("?")[0]
     ext = ".gif" if gif else (".png" if ii["mime"] == "image/png" and "thumburl" not in ii else os.path.splitext(src)[1].lower())
     if ext == ".jpeg": ext = ".jpg"
     fn = f"img/{key}{ext}"
+    if os.path.exists(os.path.join(ROOT, fn)) and key in old:
+        credits[key] = old[key]; continue
     open(os.path.join(ROOT, fn), "wb").write(get(src))
     credits[key] = dict(file=fn, title=name, author=clean(m.get("Artist", {}).get("value")) or "Desconocido",
         license=clean(m.get("LicenseShortName", {}).get("value")), license_url=m.get("LicenseUrl", {}).get("value", ""),
         source=ii["descriptionurl"], description=clean(m.get("ImageDescription", {}).get("value"))[:200])
+    os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
+    json.dump(credits | {k: v for k, v in old.items() if k not in credits}, open(cp, "w"), ensure_ascii=False, indent=2)
     print(key, fn, credits[key]["license"], "|", credits[key]["author"][:60])
 os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
 json.dump(credits, open(os.path.join(ROOT, "data/credits.json"), "w"), ensure_ascii=False, indent=2)

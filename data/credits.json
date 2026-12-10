@@ -1,0 +1,272 @@
+{
+  "tesla": {
+    "file": "img/tesla.jpg",
+    "title": "Tesla Model 3 (2023) 1X7A1678.jpg",
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_1X7A1678.jpg",
+    "description": "Tesla Model 3 (2023) in Filderstadt"
+  },
+  "enginebay": {
+    "file": "img/enginebay.jpg",
+    "title": "93SE 4-dr Engine Bay 30.jpg",
+    "author": "Hip~commonswiki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:93SE_4-dr_Engine_Bay_30.jpg",
+    "description": "Original 1993 Honda Accord SE 4-dr Sedan In the US market the SE was the last of the series when the SE model was offered as a limited edition car. It only appeared in the final year of the model seri"
+  },
+  "benz": {
+    "file": "img/benz.jpg",
+    "title": "Benz Patent Motorwagen 1886.jpg",
+    "author": "Stas Kozlovskiy",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Benz_Patent_Motorwagen_1886.jpg",
+    "description": "Benz Patent Motorwagen. Музей УГМК, Верхняя Пышма, Россия"
+  },
+  "fordt": {
+    "file": "img/fordt.jpg",
+    "title": "Ford Model T Tourabout 6301591.jpg",
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Model_T_Tourabout_6301591.jpg",
+    "description": "1911 Ford Model T Tourabout (strictly speaking, a \"1910\" model) at ADAC Deutschland Klassik 2018"
+  },
+  "fourstroke": {
+    "file": "img/fourstroke.gif",
+    "title": "4-Stroke-Engine-with-airflows.gif",
+    "author": "4-Stroke-Engine.gif: UtzOnBike (3D-model & animation: Autodesk Inventor) derivative work: Cuddlyable3 and Jahobr",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:4-Stroke-Engine-with-airflows.gif",
+    "description": "Animation of a 4-stroke engine showing airflows. The air passes through: Air filter → Carburetor (Fixed-venturi) → Throttle → Inlet manifold → Poppet valve → Combustion chamber → Poppet valve → Exhaus"
+  },
+  "block": {
+    "file": "img/block.jpg",
+    "title": "Cylinder block for V6 Diesel.jpg",
+    "author": "160SX (talk)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cylinder_block_for_V6_Diesel.jpg",
+    "description": "A full-closed cylinder block for V6 diesel engine by RYOBI LIMITED."
+  },
+  "crankshaft": {
+    "file": "img/crankshaft.jpg",
+    "title": "T27 crankshaft noBG.jpg",
+    "author": "https://commons.wikimedia.org/wiki/User:Gwafton",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:T27_crankshaft_noBG.jpg",
+    "description": "Crankshaft of Tatra 27"
+  },
+  "piston": {
+    "file": "img/piston.jpg",
+    "title": "Piston and Conn-rod for NISSAN VQ35DE by HKS 01.jpg",
+    "author": "160SX (talk)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Piston_and_Conn-rod_for_NISSAN_VQ35DE_by_HKS_01.jpg",
+    "description": "The pistons and connecting rods for NISSAN VQ35DE made by HKS at Tokyo Auto Salon 2006."
+  },
+  "camshaft": {
+    "file": "img/camshaft.gif",
+    "title": "Nockenwelle ani.gif",
+    "author": "No machine-readable author provided. Borowski~commonswiki assumed (based on copyright claims).",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Nockenwelle_ani.gif",
+    "description": "Fig. 1 Animation showing continuous looking rotating cams producing reciprocating linear motion of the cam followers."
+  },
+  "dipstick": {
+    "file": "img/dipstick.jpg",
+    "title": "Engine oil dipstick.JPG",
+    "author": "Dvortygirl",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Engine_oil_dipstick.JPG",
+    "description": "Dipstick for measuring the level of motor oil in an automobile."
+  },
+  "diesel": {
+    "file": "img/diesel.gif",
+    "title": "Four stroke diesel engine animation.gif",
+    "author": "Alexanderathomas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Four_stroke_diesel_engine_animation.gif",
+    "description": "Four stroke diesel engine animation, shows working of Four stroke diesel engine in animated GIF format."
+  },
+  "commonrail": {
+    "file": "img/commonrail.jpg",
+    "title": "Bosch common rail injector.JPG",
+    "author": "Panoha",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bosch_common_rail_injector.JPG",
+    "description": "Common rail fuel injection injector from Deutz 7.2 Litre diesel engine for Volvo FE/FL range"
+  },
+  "carburetor": {
+    "file": "img/carburetor.jpg",
+    "title": "Solex 31PIC7.jpg",
+    "author": "KaiBorgeest",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Solex_31PIC7.jpg",
+    "description": "Carburetor Solex 31PIC7 in Golf I"
+  },
+  "injector": {
+    "file": "img/injector.jpg",
+    "title": "06A906036F Noozle of Fuel Injector.jpg",
+    "author": "Europartsgiant",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:06A906036F_Noozle_of_Fuel_Injector.jpg",
+    "description": "Noozle of Fuel Injector"
+  },
+  "manifold": {
+    "file": "img/manifold.jpg",
+    "title": "Manifold (Toyota 3A-U).JPG",
+    "author": "user:Yones",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Manifold_(Toyota_3A-U).JPG",
+    "description": "ターンフロー型マニホールド"
+  },
+  "turbo": {
+    "file": "img/turbo.jpg",
+    "title": "Turbocharger.jpg",
+    "author": "Quentin Schwinn (NASA)",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Turbocharger.jpg",
+    "description": "Turbocharger cutaway used for many aerospace power and propulsion applications. Made by Mohawk Innovative Technology, Inc."
+  },
+  "catalyst": {
+    "file": "img/catalyst.jpg",
+    "title": "Catalytic Converter Interior.jpg",
+    "author": "Cyrogigabyte",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Catalytic_Converter_Interior.jpg",
+    "description": "Catalytic Converter Interior As Found in the London Museum of Science"
+  },
+  "battery": {
+    "file": "img/battery.jpg",
+    "title": "Lead-acid automotive battery, 55 Ah.jpg",
+    "author": "Cjp24",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lead-acid_automotive_battery,_55_Ah.jpg",
+    "description": "Batterie d'automobile, N° 3, tension 12 V, capacité 55 Ah, courant de démarrage 460 A, dim. : 242 × 175 × 190 mm, munie d'une poignée, de 2010."
+  },
+  "alternator": {
+    "file": "img/alternator.jpg",
+    "title": "Car alternator on a workbench surrounded by various auto parts in a garage setting.jpg",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_alternator_on_a_workbench_surrounded_by_various_auto_parts_in_a_garage_setting.jpg",
+    "description": "A car alternator is placed on a wooden workbench. Various auto parts are scattered around in a garage. The space has tools and equipment visible, suggesting active work."
+  },
+  "sparkplug": {
+    "file": "img/sparkplug.jpg",
+    "title": "Spark plug 2.jpg",
+    "author": "ProjectManhattan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spark_plug_2.jpg",
+    "description": "Spark plug"
+  },
+  "coil": {
+    "file": "img/coil.jpg",
+    "title": "Ignition coils.jpg",
+    "author": "Honda CB77 Restoration",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ignition_coils.jpg",
+    "description": "Ignition coils"
+  },
+  "starter": {
+    "file": "img/starter.jpg",
+    "title": "Automobile starter.JPG",
+    "author": "Willdre 00:20, 8 February 2007 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Automobile_starter.JPG",
+    "description": "Automobile starter motor"
+  },
+  "clutch": {
+    "file": "img/clutch.jpg",
+    "title": "Clutchdisc.jpg",
+    "author": "w:User:Sonett72 and originally uploaded to w:Image:Clutchdisc.jpg Sonett72 (49901 bytes) (clutch disc)",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Clutchdisc.jpg",
+    "description": "A clutch disc. This is a typical clutch disc. This particular clutch plate was made by Fichtel & Sachs and fits the Ford Taunus V4 engine in a Saab 95/96/97. It has a number of interesting features: T"
+  },
+  "gearbox": {
+    "file": "img/gearbox.jpg",
+    "title": "Porsche-gearbox-cutaway.jpg",
+    "author": "Desconocido",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Porsche-gearbox-cutaway.jpg",
+    "description": ""
+  },
+  "dsg": {
+    "file": "img/dsg.jpg",
+    "title": "VW DSG transmission DTMB.jpg",
+    "author": "Matti Blume",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_DSG_transmission_DTMB.jpg",
+    "description": "Sectional view of the Volkswagen Group dual clutch Direct-Shift Gearbox (DSG) transmission"
+  },
+  "differential": {
+    "file": "img/differential.jpg",
+    "title": "Differential Gear Box Model.jpg",
+    "author": "Felixaraj",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Differential_Gear_Box_Model.jpg",
+    "description": "In automobiles, while turning the inner and outer wheel rotates in different speed using differential gear box."
+  },
+  "steering": {
+    "file": "img/steering.gif",
+    "title": "Rack-And-Pinion Steering Linkage.gif",
+    "author": "Pasimi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rack-And-Pinion_Steering_Linkage.gif",
+    "description": "Rack-and-pinion steering linkage - simulation done with MeKin2D"
+  },
+  "brakes": {
+    "file": "img/brakes.jpg",
+    "title": "Disc brakes.jpg",
+    "author": "Envy fstop",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Disc_brakes.jpg",
+    "description": "Macro shot of disc brake on car."
+  },
+  "macpherson": {
+    "file": "img/macpherson.jpg",
+    "title": "Mcpherson strut.jpg",
+    "author": "User Casito on en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Mcpherson_strut.jpg",
+    "description": "A simple MacPherson strut suspension on the left front wheel of a rear-wheel drive vehicle."
+  },
+  "tire": {
+    "file": "img/tire.jpg",
+    "title": "Tire tread .jpg",
+    "author": "Jbobby",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tire_tread_.jpg",
+    "description": "car tire"
+  }
+}

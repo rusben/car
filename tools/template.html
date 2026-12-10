@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Automóvil · Enciclopedia ilustrada</title>
+<meta name="description" content="Enciclopedia ilustrada del automóvil: motor, alimentación, sistema eléctrico, transmisión, frenos, seguridad, coche eléctrico y conducción autónoma. Imágenes con licencia libre de Wikimedia Commons.">
+<meta property="og:title" content="El Automóvil · Enciclopedia ilustrada">
+<meta property="og:description" content="Cómo funciona un coche, de 1886 al coche eléctrico.">
+<meta property="og:image" content="img/enginebay.jpg">
+<meta name="theme-color" content="#14130f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='13' fill='none' stroke='%23e4572e' stroke-width='4'/><circle cx='16' cy='16' r='4' fill='%23e4572e'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <img class="hero__img" src="img/enginebay.jpg" alt="Vano motor de un automóvil">
+  <div class="hero__inner">
+    <p class="kicker kicker--light">Enciclopedia ilustrada · Edición 2026</p>
+    <h1>El Automóvil</h1>
+    <p class="hero__sub">Cómo funciona un coche: del primer motor de explosión al vehículo eléctrico y autónomo.</p>
+    <dl class="hero__stats">
+      <div><dt>Capítulos</dt><dd>{{CHAPTER_COUNT}}</dd></div>
+      <div><dt>Temas</dt><dd>{{TOPIC_COUNT}}</dd></div>
+      <div><dt>Imágenes libres</dt><dd>{{IMAGE_COUNT}}</dd></div>
+    </dl>
+    <a class="btn" href="#historia">Empezar a leer ↓</a>
+  </div>
+  <p class="hero__credit">{{HERO_CREDIT}}</p>
+</header>
+
+<nav class="nav" aria-label="Capítulos">
+  <a class="nav__brand" href="#top" aria-label="Volver arriba">EA</a>
+  <ol class="nav__list">{{NAV}}<li><a href="#creditos"><span class="num">→</span>Créditos</a></li></ol>
+  <div class="nav__progress" aria-hidden="true"><span></span></div>
+</nav>
+
+<main id="contenido">
+{{SECTIONS}}
+
+<section class="chapter credits" id="creditos" aria-labelledby="creditos-h">
+  <header class="chapter__head"><span class="chapter__num">©</span>
+  <div><p class="kicker">Fuentes</p><h2 id="creditos-h">Créditos y licencias</h2>
+  <p class="lead">Todas las imágenes proceden de <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> y se usan bajo licencias libres (Creative Commons, CC0 o dominio público). Haz clic en cada título para ver la ficha original. Los textos están inspirados en la <a href="https://rusben.github.io/elautomovil/" target="_blank" rel="noopener">Enciclopedia Interactiva del Automóvil</a> original, reescritos y actualizados.</p></div></header>
+  <div class="table-wrap"><table>
+    <thead><tr><th></th><th>Archivo</th><th>Autor</th><th>Licencia</th></tr></thead>
+    <tbody>{{CREDITS}}</tbody>
+  </table></div>
+</section>
+</main>
+
+<footer class="footer">
+  <p><b>El Automóvil</b> · Enciclopedia ilustrada · Textos bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="license">CC BY-SA 4.0</a>.</p>
+  <p><a href="https://github.com/rusben/car">Código fuente en GitHub</a> · <a href="https://rusben.github.io/elautomovil/">Versión original</a></p>
+</footer>
+
+<dialog class="lightbox" aria-label="Imagen ampliada">
+  <img alt="">
+  <p class="lightbox__cap"></p>
+  <button class="lightbox__close" type="button" aria-label="Cerrar">✕</button>
+</dialog>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

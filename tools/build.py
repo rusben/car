@@ -9,6 +9,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import CHAPTERS  # noqa: E402
 
 CREDITS = json.load(open(os.path.join(ROOT, "data/credits.json"), encoding="utf-8"))
+for _c in CREDITS.values():  # quita firmas con fecha de Wikipedia: "Usuario 00:20, 8 February 2007 (UTC)"
+    _c["author"] = re.sub(r"\s*\d{1,2}:\d{2}, \d{1,2} \w+ \d{4} \(UTC\)", "", _c["author"]).strip()
 esc = html.escape
 
 

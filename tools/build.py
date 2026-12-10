@@ -84,6 +84,8 @@ for key, c in sorted(CREDITS.items(), key=lambda kv: kv[1]["title"].lower()):
         f'<td>{esc(c["author"])}</td><td>{lic}</td></tr>'
     )
 
+import hashlib
+VER = hashlib.sha1(b"".join(open(os.path.join(ROOT, f), "rb").read() for f in ("css/style.css", "js/main.js"))).hexdigest()[:8]
 hero = CREDITS.get("enginebay", {})
 tpl = open(os.path.join(ROOT, "tools/template.html"), encoding="utf-8").read()
 page = (
@@ -91,6 +93,7 @@ page = (
     .replace("{{SECTIONS}}", "".join(sections))
     .replace("{{CREDITS}}", "".join(rows))
     .replace("{{HERO_CREDIT}}", f'Portada: {esc(short_author(hero.get("author", "")))} · {esc(hero.get("license", ""))}')
+    .replace("{{VER}}", VER)
     .replace("{{CHAPTER_COUNT}}", str(len(CHAPTERS)))
     .replace("{{TOPIC_COUNT}}", str(sum(len(c["topics"]) for c in CHAPTERS)))
     .replace("{{IMAGE_COUNT}}", str(len(CREDITS)))

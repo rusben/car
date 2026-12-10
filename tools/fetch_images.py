@@ -59,7 +59,7 @@ old = json.load(open(cp)) if os.path.exists(cp) else {}
 credits = {}
 for key, name in IMAGES.items():
     q = urllib.parse.urlencode(dict(action="query", titles="File:" + name, prop="imageinfo",
-        iiprop="url|extmetadata|mime", iiurlwidth=1400, format="json", formatversion=2))
+        iiprop="url|extmetadata|mime", iiurlwidth=1280, format="json", formatversion=2))
     pg = json.loads(get("https://commons.wikimedia.org/w/api.php?" + q))["query"]["pages"][0]
     ii = pg["imageinfo"][0]; m = ii["extmetadata"]
     gif = ii["mime"] == "image/gif"

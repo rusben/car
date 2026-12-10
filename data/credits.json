@@ -268,5 +268,77 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Tire_tread_.jpg",
     "description": "car tire"
+  },
+  "airbag": {
+    "file": "img/airbag.jpg",
+    "title": "Deployed dual airbags.jpeg",
+    "author": "User:trnsz",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deployed_dual_airbags.jpeg",
+    "description": "Dual airbags after an accident"
+  },
+  "seatbelt": {
+    "file": "img/seatbelt.jpg",
+    "title": "Car seat belt 20160810.jpg",
+    "author": "Santeri Viinamäki",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Car_seat_belt_20160810.jpg",
+    "description": "Car seat belt."
+  },
+  "crashtest": {
+    "file": "img/crashtest.jpg",
+    "title": "Crash-test-with-airbag-and-safty-belt.jpg",
+    "author": "Transport For NSW (https://www.transport.nsw.gov.au/)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crash-test-with-airbag-and-safty-belt.jpg",
+    "description": "car crash test at 40km/h with crash test dummies with different safety measures: safety belt and airbag (front), safety belt only (back, right) and no safety measure (back, left)."
+  },
+  "charging": {
+    "file": "img/charging.jpg",
+    "title": "Cologne Germany Electric-Car-Charging-Point-at-TUV-Rheinland-01.jpg",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cologne_Germany_Electric-Car-Charging-Point-at-TUV-Rheinland-01.jpg",
+    "description": "Cologne, Germany: Electric Car Charging Point at TUV Rheinland Headquarters in Cologne, Germany"
+  },
+  "evbattery": {
+    "file": "img/evbattery.jpg",
+    "title": "Lithium-Ion Battery for BMW i3 - Battery Pack.JPG",
+    "author": "RudolfSimon",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG",
+    "description": "Battery Pack for BMW-i3 Electric Vehicle (at Munich Trade-Show Electronica)"
+  },
+  "hybrid": {
+    "file": "img/hybrid.jpg",
+    "title": "Toyota Hybrid Synergy Drive (1).jpg",
+    "author": "Thomas Reincke",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_Hybrid_Synergy_Drive_(1).jpg",
+    "description": "Nachbildung des vollständigen Antriebsstrang des Toyota Prius 4 (XW50). Beim Toyota Hybridantrieb wird der Verbrennungsmotor (ICE - internal combustion engine; beim Prius 4 72 kW) durch einen Elektrom"
+  },
+  "waymo": {
+    "file": "img/waymo.jpg",
+    "title": "Waymo self-driving car front view.gk.jpg",
+    "author": "Grendelkhan",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg",
+    "description": "A Waymo self-driving car on the road in Mountain View. (Front view.)"
+  },
+  "lidar": {
+    "file": "img/lidar.png",
+    "title": "Ouster OS1-64 lidar point cloud of intersection of Folsom and Dore St, San Francisco.png",
+    "author": "Daniel L. Lu",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ouster_OS1-64_lidar_point_cloud_of_intersection_of_Folsom_and_Dore_St,_San_Francisco.png",
+    "description": "Orthographic projection of a registered point cloud captured over 18 seconds using an Ouster OS1 lidar mounted on a moving car. Approximately 23 million points were produced by the lidar during this t"
   }
 }
